@@ -1,0 +1,288 @@
+{
+  "runId": "run-1775722238840",
+  "timestamp": "2026-04-09T08:10:38.840Z",
+  "tests": {
+    "[chrome] WebOrder_Login_All_Scenarios.spec.js::Web Order Login: @smoke TC1": {
+      "testId": "[chrome] WebOrder_Login_All_Scenarios.spec.js::Web Order Login: @smoke TC1",
+      "title": "Web Order Login: @smoke TC1",
+      "file": "WebOrder_Login_All_Scenarios.spec.js",
+      "status": "failed",
+      "duration": 2625,
+      "retry": 0,
+      "error": "Error: page.goto: Target page, context or browser has been closed\nCall log:\n  - navigating to \"https://demowebshop.tricentis.com/login\", waiting until \"load\"\n\n    at C:\\Playwright_JS_Training\\tests\\UI_Test\\WebOrder_Login_All_Scenarios.spec.js:13:16",
+      "steps": [
+        {
+          "title": "Launch browser",
+          "duration": 297,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create context",
+          "duration": 42,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 264,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/login\"",
+          "duration": 1985,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Close context",
+          "duration": 237,
+          "category": "pw:api"
+        }
+      ],
+      "attachments": {
+        "screenshots": [],
+        "videos": [
+          "C:\\Playwright_JS_Training\\test-results\\WebOrder_Login_All_Scenarios-Web-Order-Login-smoke-TC1-chrome\\video.webm"
+        ],
+        "traces": [
+          "./traces/[chrome] WebOrder_Login_All_Scenarios.spec.js____Web Order Login__ @smoke TC1-trace-0.zip"
+        ],
+        "custom": []
+      }
+    },
+    "[chrome] WebOrder_Login_All_Scenarios.spec.js::Web Order Login: @smoke TC2": {
+      "testId": "[chrome] WebOrder_Login_All_Scenarios.spec.js::Web Order Login: @smoke TC2",
+      "title": "Web Order Login: @smoke TC2",
+      "file": "WebOrder_Login_All_Scenarios.spec.js",
+      "status": "failed",
+      "duration": 2785,
+      "retry": 0,
+      "error": "Error: page.goto: Target page, context or browser has been closed\nCall log:\n  - navigating to \"https://demowebshop.tricentis.com/login\", waiting until \"load\"\n\n    at C:\\Playwright_JS_Training\\tests\\UI_Test\\WebOrder_Login_All_Scenarios.spec.js:13:16",
+      "steps": [
+        {
+          "title": "Launch browser",
+          "duration": 320,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create context",
+          "duration": 19,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 276,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/login\"",
+          "duration": 2111,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Close context",
+          "duration": 298,
+          "category": "pw:api"
+        }
+      ],
+      "attachments": {
+        "screenshots": [],
+        "videos": [
+          "C:\\Playwright_JS_Training\\test-results\\WebOrder_Login_All_Scenarios-Web-Order-Login-smoke-TC2-chrome\\video.webm"
+        ],
+        "traces": [
+          "./traces/[chrome] WebOrder_Login_All_Scenarios.spec.js____Web Order Login__ @smoke TC2-trace-0.zip"
+        ],
+        "custom": []
+      }
+    },
+    "[chrome] WebOrder_Login_All_Scenarios.spec.js::Web Order Login: @smoke TC3": {
+      "testId": "[chrome] WebOrder_Login_All_Scenarios.spec.js::Web Order Login: @smoke TC3",
+      "title": "Web Order Login: @smoke TC3",
+      "file": "WebOrder_Login_All_Scenarios.spec.js",
+      "status": "passed",
+      "duration": 3707,
+      "retry": 0,
+      "steps": [
+        {
+          "title": "Launch browser",
+          "duration": 354,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create context",
+          "duration": 16,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 248,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/login\"",
+          "duration": 2355,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Click getByRole('link', { name: 'Log in' })",
+          "duration": 478,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"Admin11\" getByRole('textbox', { name: 'Email' })",
+          "duration": 47,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"Passcode123\" getByRole('textbox', { name: 'Password' })",
+          "duration": 50,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('button', { name: 'Log in' })",
+          "duration": 84,
+          "category": "pw:api"
+        },
+        {
+          "title": "Close context",
+          "duration": 161,
+          "category": "pw:api"
+        }
+      ],
+      "attachments": {
+        "screenshots": [],
+        "videos": [
+          "C:\\Playwright_JS_Training\\test-results\\WebOrder_Login_All_Scenarios-Web-Order-Login-smoke-TC3-chrome\\video.webm"
+        ],
+        "traces": [
+          "./traces/[chrome] WebOrder_Login_All_Scenarios.spec.js____Web Order Login__ @smoke TC3-trace-0.zip"
+        ],
+        "custom": []
+      }
+    },
+    "[chrome] WebOrder_Login_All_Scenarios.spec.js::Web Order Login: @smoke TC4": {
+      "testId": "[chrome] WebOrder_Login_All_Scenarios.spec.js::Web Order Login: @smoke TC4",
+      "title": "Web Order Login: @smoke TC4",
+      "file": "WebOrder_Login_All_Scenarios.spec.js",
+      "status": "passed",
+      "duration": 4289,
+      "retry": 0,
+      "steps": [
+        {
+          "title": "Create context",
+          "duration": 10,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 223,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/login\"",
+          "duration": 2606,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Click getByRole('link', { name: 'Log in' })",
+          "duration": 472,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"dhivegowda@gmail.com\" getByRole('textbox', { name: 'Email' })",
+          "duration": 84,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"\" getByRole('textbox', { name: 'Password' })",
+          "duration": 34,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('button', { name: 'Log in' })",
+          "duration": 409,
+          "category": "pw:api"
+        },
+        {
+          "title": "Close context",
+          "duration": 187,
+          "category": "pw:api"
+        }
+      ],
+      "attachments": {
+        "screenshots": [],
+        "videos": [
+          "C:\\Playwright_JS_Training\\test-results\\WebOrder_Login_All_Scenarios-Web-Order-Login-smoke-TC4-chrome\\video.webm"
+        ],
+        "traces": [
+          "./traces/[chrome] WebOrder_Login_All_Scenarios.spec.js____Web Order Login__ @smoke TC4-trace-0.zip"
+        ],
+        "custom": []
+      }
+    },
+    "[chrome] WebOrder_Login_All_Scenarios.spec.js::Web Order Login: @smoke TC5": {
+      "testId": "[chrome] WebOrder_Login_All_Scenarios.spec.js::Web Order Login: @smoke TC5",
+      "title": "Web Order Login: @smoke TC5",
+      "file": "WebOrder_Login_All_Scenarios.spec.js",
+      "status": "passed",
+      "duration": 4364,
+      "retry": 0,
+      "steps": [
+        {
+          "title": "Create context",
+          "duration": 7,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 254,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/login\"",
+          "duration": 2637,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Click getByRole('link', { name: 'Log in' })",
+          "duration": 488,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"\" getByRole('textbox', { name: 'Email' })",
+          "duration": 75,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"admin1234\" getByRole('textbox', { name: 'Password' })",
+          "duration": 30,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('button', { name: 'Log in' })",
+          "duration": 390,
+          "category": "pw:api"
+        },
+        {
+          "title": "Close context",
+          "duration": 164,
+          "category": "pw:api"
+        }
+      ],
+      "attachments": {
+        "screenshots": [],
+        "videos": [
+          "C:\\Playwright_JS_Training\\test-results\\WebOrder_Login_All_Scenarios-Web-Order-Login-smoke-TC5-chrome\\video.webm"
+        ],
+        "traces": [
+          "./traces/[chrome] WebOrder_Login_All_Scenarios.spec.js____Web Order Login__ @smoke TC5-trace-0.zip"
+        ],
+        "custom": []
+      }
+    }
+  }
+}

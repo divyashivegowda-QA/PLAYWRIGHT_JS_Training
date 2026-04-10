@@ -1,0 +1,32 @@
+[
+    {
+      "test_case": "TC1",
+      "uname": "dhivegowda@gmail.com", 
+      "password": "Passcode123",
+      "exp_result":"Register"
+    },
+    { 
+        "test_case": "TC2",
+        "uname": "dhivegowda@gmail.com", 
+        "password": "admin1234",
+        "exp_result":"The credentials provided are incorrect"
+      },
+      { 
+        "test_case": "TC3",
+        "uname": "Admin11", 
+        "password": "Passcode123",
+        "exp_result":"No customer account found"
+      },
+      { 
+        "test_case": "TC4",
+        "uname": "dhivegowda@gmail.com", 
+        "password": "",
+        "exp_result":"The credentials provided are incorrect"
+      },
+      { 
+        "test_case": "TC5",
+        "uname": "", 
+        "password": "admin1234",
+        "exp_result":"No customer account found"
+      }
+  ]

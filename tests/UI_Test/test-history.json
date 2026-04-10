@@ -1,0 +1,285 @@
+{
+  "runs": [
+    {
+      "runId": "run-1775717976684",
+      "timestamp": "2026-04-09T06:59:36.684Z"
+    },
+    {
+      "runId": "run-1775721802396",
+      "timestamp": "2026-04-09T08:03:22.396Z"
+    },
+    {
+      "runId": "run-1775722199414",
+      "timestamp": "2026-04-09T08:09:59.414Z"
+    },
+    {
+      "runId": "run-1775722238840",
+      "timestamp": "2026-04-09T08:10:38.840Z"
+    },
+    {
+      "runId": "run-1775722397718",
+      "timestamp": "2026-04-09T08:13:17.718Z"
+    }
+  ],
+  "tests": {
+    "[chromium] WebOrder_Login_All_Scenarios.spec.js::Web Order Login: @smoke TC1": [
+      {
+        "passed": true,
+        "duration": 4936,
+        "timestamp": "2026-04-09T07:00:01.469Z",
+        "runId": "run-1775717976684",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] WebOrder_Login_All_Scenarios.spec.js::Web Order Login: @smoke TC2": [
+      {
+        "passed": true,
+        "duration": 4424,
+        "timestamp": "2026-04-09T07:00:01.469Z",
+        "runId": "run-1775717976684",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] WebOrder_Login_All_Scenarios.spec.js::Web Order Login: @smoke TC3": [
+      {
+        "passed": true,
+        "duration": 3594,
+        "timestamp": "2026-04-09T07:00:01.469Z",
+        "runId": "run-1775717976684",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] WebOrder_Login_All_Scenarios.spec.js::Web Order Login: @smoke TC4": [
+      {
+        "passed": true,
+        "duration": 4248,
+        "timestamp": "2026-04-09T07:00:01.469Z",
+        "runId": "run-1775717976684",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] WebOrder_Login_All_Scenarios.spec.js::Web Order Login: @smoke TC5": [
+      {
+        "passed": true,
+        "duration": 4053,
+        "timestamp": "2026-04-09T07:00:01.469Z",
+        "runId": "run-1775717976684",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chrome] WebOrder_Login_All_Scenarios.spec.js::Web Order Login: @smoke TC1": [
+      {
+        "passed": true,
+        "duration": 5814,
+        "timestamp": "2026-04-09T08:03:47.876Z",
+        "runId": "run-1775721802396",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 5072,
+        "timestamp": "2026-04-09T08:10:24.311Z",
+        "runId": "run-1775722199414",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 2625,
+        "timestamp": "2026-04-09T08:11:05.767Z",
+        "runId": "run-1775722238840",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chrome] WebOrder_Login_All_Scenarios.spec.js::Web Order Login: @smoke TC2": [
+      {
+        "passed": true,
+        "duration": 4113,
+        "timestamp": "2026-04-09T08:03:47.876Z",
+        "runId": "run-1775721802396",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 4087,
+        "timestamp": "2026-04-09T08:10:24.311Z",
+        "runId": "run-1775722199414",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 2785,
+        "timestamp": "2026-04-09T08:11:05.767Z",
+        "runId": "run-1775722238840",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chrome] WebOrder_Login_All_Scenarios.spec.js::Web Order Login: @smoke TC3": [
+      {
+        "passed": true,
+        "duration": 3806,
+        "timestamp": "2026-04-09T08:03:47.876Z",
+        "runId": "run-1775721802396",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 3686,
+        "timestamp": "2026-04-09T08:10:24.311Z",
+        "runId": "run-1775722199414",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 3707,
+        "timestamp": "2026-04-09T08:11:05.767Z",
+        "runId": "run-1775722238840",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chrome] WebOrder_Login_All_Scenarios.spec.js::Web Order Login: @smoke TC4": [
+      {
+        "passed": true,
+        "duration": 4014,
+        "timestamp": "2026-04-09T08:03:47.876Z",
+        "runId": "run-1775721802396",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 4179,
+        "timestamp": "2026-04-09T08:10:24.311Z",
+        "runId": "run-1775722199414",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 4289,
+        "timestamp": "2026-04-09T08:11:05.767Z",
+        "runId": "run-1775722238840",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chrome] WebOrder_Login_All_Scenarios.spec.js::Web Order Login: @smoke TC5": [
+      {
+        "passed": true,
+        "duration": 4373,
+        "timestamp": "2026-04-09T08:03:47.876Z",
+        "runId": "run-1775721802396",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 4123,
+        "timestamp": "2026-04-09T08:10:24.311Z",
+        "runId": "run-1775722199414",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 4364,
+        "timestamp": "2026-04-09T08:11:05.767Z",
+        "runId": "run-1775722238840",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chrome] OrangeHRM_Add_User.spec.js::test @smoke": [
+      {
+        "passed": false,
+        "duration": 46329,
+        "timestamp": "2026-04-09T08:14:07.432Z",
+        "runId": "run-1775722397718",
+        "skipped": false,
+        "retry": 0
+      }
+    ]
+  },
+  "summaries": [
+    {
+      "runId": "run-1775717976684",
+      "timestamp": "2026-04-09T06:59:36.684Z",
+      "total": 5,
+      "passed": 5,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 24785,
+      "passRate": 100
+    },
+    {
+      "runId": "run-1775721802396",
+      "timestamp": "2026-04-09T08:03:22.396Z",
+      "total": 5,
+      "passed": 5,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 25479,
+      "passRate": 100
+    },
+    {
+      "runId": "run-1775722199414",
+      "timestamp": "2026-04-09T08:09:59.414Z",
+      "total": 5,
+      "passed": 5,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 24896,
+      "passRate": 100
+    },
+    {
+      "runId": "run-1775722238840",
+      "timestamp": "2026-04-09T08:10:38.840Z",
+      "total": 5,
+      "passed": 3,
+      "failed": 2,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 26927,
+      "passRate": 60
+    },
+    {
+      "runId": "run-1775722397718",
+      "timestamp": "2026-04-09T08:13:17.718Z",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 49714,
+      "passRate": 0
+    }
+  ],
+  "runFiles": {
+    "run-1775717976684": "./history-runs/run-1775717976684.json",
+    "run-1775721802396": "./history-runs/run-1775721802396.json",
+    "run-1775722199414": "./history-runs/run-1775722199414.json",
+    "run-1775722238840": "./history-runs/run-1775722238840.json",
+    "run-1775722397718": "./history-runs/run-1775722397718.json"
+  }
+}

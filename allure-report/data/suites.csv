@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","16442","test @smoke","chrome","2026-04-09","failed","2026-04-09","","OrangeHRM_Add_User.spec.js","",""
+"","4854","Web Order Login: @smoke TC5","chrome","2026-04-09","passed","2026-04-09","","WebOrder_Login_All_Scenarios.spec.js","",""
+"","4263","Web Order Login: @smoke TC2","chrome","2026-04-09","passed","2026-04-09","","WebOrder_Login_All_Scenarios.spec.js","",""
+"","4444","Web Order Login: @smoke TC4","chrome","2026-04-09","passed","2026-04-09","","WebOrder_Login_All_Scenarios.spec.js","",""
+"","4918","Web Order Login: @smoke TC1","chrome","2026-04-09","passed","2026-04-09","","WebOrder_Login_All_Scenarios.spec.js","",""
+"","3882","Web Order Login: @smoke TC3","chrome","2026-04-09","passed","2026-04-09","","WebOrder_Login_All_Scenarios.spec.js","",""
